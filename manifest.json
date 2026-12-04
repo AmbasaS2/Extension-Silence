@@ -1,12 +1,12 @@
 {
-    "display_name": "Silence Player",
+    "display_name": "Silence Player · Lab",
     "loading_order": 5,
     "requires": [],
     "optional": [],
     "js": "index.js",
     "css": "",
-    "author": "Cohee1207",
-    "version": "1.0.0",
-    "homePage": "https://github.com/Cohee1207/Extension-Silence",
-    "auto_update": true
+    "author": "Cohee1207 / AmbasaS2 (experimental fork)",
+    "version": "1.0.1-lab.1",
+    "homePage": "https://github.com/AmbasaS2/Extension-Silence",
+    "auto_update": false
 }
